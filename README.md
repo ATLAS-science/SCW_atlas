@@ -1,6 +1,6 @@
 # SCW Authors Atlas
 
-**Open the atlas: https://zebozebo702.github.io/SCW_atlas/**
+**Open the atlas: https://atlas-science.github.io/SCW_atlas/**
 
 A map of the people of **the Spatial Computing Workshop (SCW)**: a workshop on computing where place matters: sensors in a field, cells in a tissue, robots that build a shape.
 

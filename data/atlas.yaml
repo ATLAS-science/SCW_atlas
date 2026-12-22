@@ -3,8 +3,8 @@ id: scw
 short: "SCW"
 name: "Spatial Computing Workshop"
 edition_word: workshop
-repo: https://github.com/ZeboZebo702/SCW_atlas
-site: https://zebozebo702.github.io/SCW_atlas/
+repo: https://github.com/ATLAS-science/SCW_atlas
+site: https://atlas-science.github.io/SCW_atlas/
 intro: >-
   Every circle is a person who gave a paper or a talk at the Spatial Computing Workshop (SCW):
   a workshop on computing where place matters: sensors in a field, cells in a tissue, robots that build a shape. It met with SASO from 2008 to 2011 and with the conference on software agents AAMAS from 2012 to 2014.
