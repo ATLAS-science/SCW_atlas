@@ -1,0 +1,9 @@
+# One row per edition of SCW. Read by tools/import_items.py. host: the conference it met with (empty = on its own).
+n	year	own_number	host	dates	place	web
+1	2008	1	saso	October 20-24, 2008	Venice, Italy	https://projects.csail.mit.edu/scw08/program.html
+2	2009	2	saso	September 14, 2009	San Francisco, CA, USA	https://doi.org/10.1109/SASOW.2010
+3	2010	3	saso	September 27 - October 1, 2010	Budapest, Hungary	https://doi.org/10.1109/SASOW.2010
+4	2011	4	saso	October 3-7, 2011	Ann Arbor, MI, USA	https://doi.org/10.1109/SASOW.2011
+5	2012	5	aamas	June 5, 2012	Valencia, Spain	https://spatial-computing.lacl.fr/scw12/start
+6	2013	6	aamas	May 6, 2013	Saint Paul, MN, USA	https://spatial-computing.lacl.fr/scw13
+7	2014	7	aamas	May 6, 2014	Paris, France	https://spatial-computing.lacl.fr/scw14

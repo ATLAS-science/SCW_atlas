@@ -1,0 +1,16 @@
+# SCW 2012 (5th SCW), held with AAMAS 2012
+# source: https://ifaamas.csc.liv.ac.uk/AAMAS/aamas2012/images/stories/site/workshops/w21-scw-program.pdf (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-22.
+@session Language | 
+Lightweight Simulation Scripting with Proto | Jacob Beal {Jacob Beal Dblpecxbjfd}; Kyle Usbeck {Kyle Usbeck Dblpbaxfacb}; Brian Krisler
+Arbitrary Nesting of Spatial Computations | Antoine Spicher {Antoine Spicher Dblpbexdaha}; Olivier Michel {Olivier Michel Dblpfexccjayb}; Jean-Louis Giavitto {Jean-Louis Giavitto Dblpddxfige}
+Recursivity in Field-Based Programming: the Firing Squad Example | Luidnel Maignan {Luidnel Maignan Dblpiixhaje}; Jean-Baptiste Yunès
+@session Applications I | 
+Spatial Computing for Non-IT Specialists | Steffan Karger; Agostino Di Figlia; Maurice Bos; Andrei Pruteanu {Andrei Pruteanu Dblpddxjaie}; Stefan Dulman {Stefan Dulman Dblpgexihf}
+Spatial Structures Programming for Music | Jean Bresson
+@session Distributed Systems | 
+Decentralized Spatial Algorithm Design | Matt Duckham
+On the Space-Time Situation of Pervasive Service Ecosystems | Mirko Viroli {Mirko Viroli Dblpvxmirkoviroli}; Graeme Stevenson {Graeme Stevenson Dblpcbxehdj}
+@session Applications II | 
+Evolution of Controller-Free Molecular Motors from Spatial Constraints | Jose-David Fernandez; René Doursat {René Doursat Dblpecxbfi}; Francisco J. Vico
+Towards a Robust Spatial Computing Language for Modular Robots | Ulrik Schultz {Ulrik Pagh Schultz Dblpfjxdgea}

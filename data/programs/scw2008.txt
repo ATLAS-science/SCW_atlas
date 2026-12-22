@@ -1,0 +1,18 @@
+# SCW 2008 (1st SCW), held with SASO 2008
+# source: https://projects.csail.mit.edu/scw08/program.html; dblp (conf/saso) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-22.
+@talk Defining Spatial Computing | Jacob Beal {Jacob Beal Dblpecxbjfd}
+@invited Topological Rewriting for Spatial Computing | Antoine Spicher {Antoine Spicher Dblpbexdaha}
+@invited Engineering Self-Organizing Systems | Radhika Nagpal {Radhika Nagpal Dblpiexfgdh}
+@session Directions | 
+Bioinspired Environmental Coordination in Spatial Computing Systems | Justin Werfel {Justin Werfel Dblpebxcfg}; Yaneer Bar-Yam {Yaneer Bar-Yam Dblpdfxgigi}; Donald E. Ingber {Donald E. Ingber Dblpjaxcgfd}
+Nature-Inspired Spatial Metaphors for Pervasive Service Ecosystems | Cynthia Villalba {Cynthia Villalba Dblpcfxhgdg}; Alberto Rosi {Alberto Rosi Dblpfdxedac}; Mirko Viroli {Mirko Viroli Dblpvxmirkoviroli}; Franco Zambonelli {Franco Zambonelli Dblpfexdbea}
+Cells Are Plausible Targets for High-Level Spatial Languages | Jacob Beal {Jacob Beal Dblpecxbjfd}; Jonathan Bachrach {Jonathan Bachrach Dblpjcxcaij}
+@session Language and Theory | 
+Spatial Self-Organization of Heterogeneous, Modular Architectures | René Doursat {René Doursat Dblpecxbfi}
+Integer Gradient for Cellular Automata: Principle and Examples | Luidnel Maignan {Luidnel Maignan Dblpiixhaje}; Frédéric Gruau {Frédéric Gruau Dblpgbxefc}
+Connectivity Service for Mobile Ad-Hoc Networks | Alejandro Cornejo {Alejandro Cornejo Dblpiixdheb}; Nancy A. Lynch {Nancy A. Lynch Dblplxnancyalynch}
+@session Domains | 
+Spatial Computing with Labels | Ulrik Pagh Schultz {Ulrik Pagh Schultz Dblpfjxdgea}; Mirko Bordignon {Mirko Bordignon Dblpdgxbdab}; David Johan Christensen {David Johan Christensen Dblphfxddhj}; Kasper Støy {Kasper Støy Dblpbgxgfhh}
+Aspects of Distance Sensitive Design of Wireless Sensor Networks | Vinod Kulathumani {Vinod Kulathumani Dblpifxfegd}; Anish Arora {Anish Arora Dblpaxaarora}
+Artificial Ontogeny for Truss Structure Design | Alexandre Devert {Alexandre Devert Dblphdxcig}; Nicolas Bredèche {Nicolas Bredèche Dblpggxgigb}; Marc Schoenauer {Marc Schoenauer Dblpghxfcdf}

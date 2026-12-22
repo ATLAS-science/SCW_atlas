@@ -1,0 +1,10 @@
+# SCW 2010 (3rd SCW), held with SASO 2010
+# source: dblp (conf/saso) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-22.
+# GAP: no sessions or session chairs yet.
+A Spatial Computing Approach for Integrity Checking of Objects Groups | Michel Banâtre {Michel Banâtre Dblpfdxgbib}; Fabien Allard {Fabien Allard Dblphcxhchg}; Paul Couderc {Paul Couderc Dblpdhxfhbg}
+Cellular Automata with Irregular Structure: A Compact Representation | Jana Baran {Jana Baran Dblpbfxjibf}; Pavel Petrovic {Pavel Petrovic Dblpbcxfafe}; Marc Schoenauer {Marc Schoenauer Dblpghxfcdf}
+A Basis Set of Operators for Space-Time Computations | Jacob Beal {Jacob Beal Dblpecxbjfd}
+Spatial Programming for Music Representation and Analysis | Louis Bigo {Louis Bigo Dblpfexjibf}; Antoine Spicher {Antoine Spicher Dblpbexdaha}; Olivier Michel {Olivier Michel Dblpfexccjayb}
+Massively Parallel Automata in Euclidean Space-Time | Denys Duchier {Denys Duchier Dblpdfxdebh}; Jérôme Durand-Lose {Jérôme Durand-Lose Dblpdxjodurandlose}; Maxime Senot {Maxime Senot Dblpijxiica}
+Gravity Points in Potential-Field Approaches to Self Organisation | Aaron Sampson {Aaron Sampson Dblpfcxjibf}; Graeme Smith {Graeme Smith Dblpghxcfjf}
