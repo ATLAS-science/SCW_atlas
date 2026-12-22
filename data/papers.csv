@@ -1,0 +1,76 @@
+edition,year,kind,title,people,session,programme
+1,2008,talk,Defining Spatial Computing,Jacob Beal,,scw2008.txt
+1,2008,invited,Topological Rewriting for Spatial Computing,Antoine Spicher,,scw2008.txt
+1,2008,invited,Engineering Self-Organizing Systems,Radhika Nagpal,,scw2008.txt
+1,2008,session,Directions,,,scw2008.txt
+1,2008,paper,Bioinspired Environmental Coordination in Spatial Computing Systems,Justin Werfel; Yaneer Bar-Yam; Donald E. Ingber,Directions,scw2008.txt
+1,2008,paper,Nature-Inspired Spatial Metaphors for Pervasive Service Ecosystems,Cynthia Villalba; Alberto Rosi; Mirko Viroli; Franco Zambonelli,Directions,scw2008.txt
+1,2008,paper,Cells Are Plausible Targets for High-Level Spatial Languages,Jacob Beal; Jonathan Bachrach,Directions,scw2008.txt
+1,2008,session,Language and Theory,,,scw2008.txt
+1,2008,paper,"Spatial Self-Organization of Heterogeneous, Modular Architectures",René Doursat,Language and Theory,scw2008.txt
+1,2008,paper,Integer Gradient for Cellular Automata: Principle and Examples,Luidnel Maignan; Frédéric Gruau,Language and Theory,scw2008.txt
+1,2008,paper,Connectivity Service for Mobile Ad-Hoc Networks,Alejandro Cornejo; Nancy A. Lynch,Language and Theory,scw2008.txt
+1,2008,session,Domains,,,scw2008.txt
+1,2008,paper,Spatial Computing with Labels,Ulrik Pagh Schultz; Mirko Bordignon; David Johan Christensen; Kasper Støy,Domains,scw2008.txt
+1,2008,paper,Aspects of Distance Sensitive Design of Wireless Sensor Networks,Vinod Kulathumani; Anish Arora,Domains,scw2008.txt
+1,2008,paper,Artificial Ontogeny for Truss Structure Design,Alexandre Devert; Nicolas Bredèche; Marc Schoenauer,Domains,scw2008.txt
+2,2009,paper,Spatial Computing as Intensional Data Parallelism,Antoine Spicher; Olivier Michel; Jean-Louis Giavitto,,scw2009.txt
+2,2009,paper,Dynamically Defined Processes for Spatial Computers,Jacob Beal,,scw2009.txt
+2,2009,paper,Spatial Coordination of Pervasive Systems through Chemical-Inspired Tuple Spaces,Mirko Viroli; Matteo Casadei; Sara Montagna; Franco Zambonelli,,scw2009.txt
+2,2009,paper,A Biologically Inspired Spatial Computer That Learns to See and Act,Paul Robertson; Robert Laddaga,,scw2009.txt
+3,2010,paper,A Spatial Computing Approach for Integrity Checking of Objects Groups,Michel Banâtre; Fabien Allard; Paul Couderc,,scw2010.txt
+3,2010,paper,Cellular Automata with Irregular Structure: A Compact Representation,Jana Baran; Pavel Petrovic; Marc Schoenauer,,scw2010.txt
+3,2010,paper,A Basis Set of Operators for Space-Time Computations,Jacob Beal,,scw2010.txt
+3,2010,paper,Spatial Programming for Music Representation and Analysis,Louis Bigo; Antoine Spicher; Olivier Michel,,scw2010.txt
+3,2010,paper,Massively Parallel Automata in Euclidean Space-Time,Denys Duchier; Jérôme Durand-Lose; Maxime Senot,,scw2010.txt
+3,2010,paper,Gravity Points in Potential-Field Approaches to Self Organisation,Aaron Sampson; Graeme Smith,,scw2010.txt
+4,2011,paper,On the Evaluation of Space-Time Functions,Jacob Beal; Kyle Usbeck,,scw2011.txt
+4,2011,paper,Rekindling Parallelism,Frédéric Gruau; Fabien Michel,,scw2011.txt
+4,2011,paper,Spatial Computers for Emergency Management,Avgoustinos Filippoupolitis; Gökçe Görbil; Erol Gelenbe,,scw2011.txt
+4,2011,paper,Convex Hulls on Cellular Spaces: Spatial Computing on Cellular Automata,Luidnel Maignan; Frédéric Gruau,,scw2011.txt
+4,2011,paper,Spatial Sorting Algorithms for Parallel Computing in Networks,Max OrHai; Christof Teuscher,,scw2011.txt
+4,2011,paper,State Space Exploration of Spatially Organized Populations of Agents,Antoine Dautriche; Jean-Louis Giavitto; Hanna Klaudel; Franck Pommereau,,scw2011.txt
+4,2011,paper,Using Morphogenetic Models to Develop Spatial Structures,Jacob Beal; Jessica Lowell; Annan Mozeika; Kyle Usbeck,,scw2011.txt
+4,2011,paper,Homeostatic Architectures for Robust Spatial Computing,David H. Ackley; Lance R. Williams,,scw2011.txt
+5,2012,session,Language,,,scw2012.txt
+5,2012,paper,Lightweight Simulation Scripting with Proto,Jacob Beal; Kyle Usbeck; Brian Krisler,Language,scw2012.txt
+5,2012,paper,Arbitrary Nesting of Spatial Computations,Antoine Spicher; Olivier Michel; Jean-Louis Giavitto,Language,scw2012.txt
+5,2012,paper,Recursivity in Field-Based Programming: the Firing Squad Example,Luidnel Maignan; Jean-Baptiste Yunès,Language,scw2012.txt
+5,2012,session,Applications I,,,scw2012.txt
+5,2012,paper,Spatial Computing for Non-IT Specialists,Steffan Karger; Agostino Di Figlia; Maurice Bos; Andrei Pruteanu; Stefan Dulman,Applications I,scw2012.txt
+5,2012,paper,Spatial Structures Programming for Music,Jean Bresson,Applications I,scw2012.txt
+5,2012,session,Distributed Systems,,,scw2012.txt
+5,2012,paper,Decentralized Spatial Algorithm Design,Matt Duckham,Distributed Systems,scw2012.txt
+5,2012,paper,On the Space-Time Situation of Pervasive Service Ecosystems,Mirko Viroli; Graeme Stevenson,Distributed Systems,scw2012.txt
+5,2012,session,Applications II,,,scw2012.txt
+5,2012,paper,Evolution of Controller-Free Molecular Motors from Spatial Constraints,Jose-David Fernandez; René Doursat; Francisco J. Vico,Applications II,scw2012.txt
+5,2012,paper,Towards a Robust Spatial Computing Language for Modular Robots,Ulrik Pagh Schultz,Applications II,scw2012.txt
+6,2013,session,Models I,,,scw2013.txt
+6,2013,paper,Engineering Confluent Computational Fields: from Functions to Rewrite Rules,Mirko Viroli,Models I,scw2013.txt
+6,2013,paper,Declarative Multidimensional Spatial Programming,John Plaice; Jarryd P. Beck; Blanca Mancilla,Models I,scw2013.txt
+6,2013,paper,Promoting Space-Aware Coordination: ReSpecT as a Spatial-Computing Virtual Machine,Stefano Mariani; Andrea Omicini,Models I,scw2013.txt
+6,2013,session,Algorithms I,,,scw2013.txt
+6,2013,paper,Modeling Inertia in an Amorphous Computing Medium,Alyssa S. Morgan; Daniel N. Coore,Algorithms I,scw2013.txt
+6,2013,paper,Computing Activity in Space,Martin Potier; Antoine Spicher; Olivier Michel,Algorithms I,scw2013.txt
+6,2013,paper,Accelerating Approximate Consensus with Self-Organizing Overlays,Jacob Beal,Algorithms I,scw2013.txt
+6,2013,session,Algorithms II,,,scw2013.txt
+6,2013,paper,AREA: an Automatic Runtime Evolutionary Adaptation Mechanism for Creating Self-Adaptation Algorithms in Wireless Networks,Qingzhi Liu; Stefan Dulman; Martijn Warnier,Algorithms II,scw2013.txt
+6,2013,session,Applications,,,scw2013.txt
+6,2013,paper,Spatial Computing in an Orbital Environment: An Extrapolation of the Unique Constraints of this Special Case to other Spatial Computing Environments,Jeremy Straub,Applications,scw2013.txt
+6,2013,paper,Spatial Programming for Musical Transformations and Harmonization,Louis Bigo; Jean-Louis Giavitto; Antoine Spicher,Applications,scw2013.txt
+6,2013,paper,Application of Force-Directed Graphs on Character Positioning,Christine Talbot; G. Michael Youngblood,Applications,scw2013.txt
+6,2013,session,Models II,,,scw2013.txt
+6,2013,paper,Population Protocols on Graphs: A Hierarchy,Olivier Bournez; Jonas Lefèvre,Models II,scw2013.txt
+6,2013,paper,Spatial Computation and Algorithmic Information Content in Non-DNA based Molecular Self-Assembly,Germán Terrazas; Leong Ting Lui; Natalio Krasnogor,Models II,scw2013.txt
+6,2013,session,Coordination,,,scw2013.txt
+6,2013,paper,Teams to Exploit Spatial Locality Among Agents,James Parker; Maria Gini,Coordination,scw2013.txt
+6,2013,paper,Composing Gradients for a Context-Aware Navigation of Users in a Smart-City,Sara Montagna; Mirko Viroli,Coordination,scw2013.txt
+7,2014,paper,Self-Timed Patterning,Micah Brodsky,,scw2014.txt
+7,2014,paper,Towards a Unified Model of Spatial Computing,Jacob Beal; Mirko Viroli; Ferruccio Damiani,,scw2014.txt
+7,2014,paper,Graph Stores based on Spatial Computers,Dominic Pacher; Robert Binna; Günther Specht,,scw2014.txt
+7,2014,invited,Causal Dynamics of Graphs and Discrete Manifolds,Pablo Arrighi,,scw2014.txt
+7,2014,paper,Predicting Spatial Self-Organization with Statistical Moments,Linge Bai; Robert Gilmore; David Breen,,scw2014.txt
+7,2014,paper,DiSCUS: a Simulation Platform for Conjugation Computing,Angel Goni-Moreno; Martyn Amos,,scw2014.txt
+7,2014,paper,Population Dynamics and Spread of Invasive Species in Response to Changing Scale of Landscape Pattern Scenarios: Current Issues and Challenges,Audrey Lustig; Daniel Stouffer; Mariona Roige; Susan P. Worner,,scw2014.txt
+7,2014,paper,Applying Spatial Computing to Everyday Interactive Designs,Stefan Dulman; Chris Kievid,,scw2014.txt
+7,2014,paper,Memory as an Organizer of Dynamic Modules in a Network of Potential Interactions,Mesut Yucel; Uri Hershberg,,scw2014.txt

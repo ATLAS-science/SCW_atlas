@@ -1,0 +1,23 @@
+# SCW 2013 (6th SCW), held with AAMAS 2013
+# source: https://spatial-computing.lacl.fr/scw13 (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-22.
+@session Models I | 
+Engineering Confluent Computational Fields: from Functions to Rewrite Rules | Mirko Viroli {Mirko Viroli Dblpvxmirkoviroli}
+Declarative Multidimensional Spatial Programming | John Plaice; Jarryd P. Beck; Blanca Mancilla
+Promoting Space-Aware Coordination: ReSpecT as a Spatial-Computing Virtual Machine | Stefano Mariani {Stefano Mariani Dblpgfxjgeyb}; Andrea Omicini {Andrea Omicini Dblpoxandreaomicini}
+@session Algorithms I | 
+Modeling Inertia in an Amorphous Computing Medium | Alyssa S. Morgan; Daniel N. Coore
+Computing Activity in Space | Martin Potier; Antoine Spicher {Antoine Spicher Dblpbexdaha}; Olivier Michel {Olivier Michel Dblpfexccjayb}
+Accelerating Approximate Consensus with Self-Organizing Overlays | Jacob Beal {Jacob Beal Dblpecxbjfd}
+@session Algorithms II | 
+AREA: an Automatic Runtime Evolutionary Adaptation Mechanism for Creating Self-Adaptation Algorithms in Wireless Networks | Qingzhi Liu {Qingzhi Liu Dblpafxbaeii}; Stefan Dulman {Stefan Dulman Dblpgexihf}; Martijn Warnier
+@session Applications | 
+Spatial Computing in an Orbital Environment: An Extrapolation of the Unique Constraints of this Special Case to other Spatial Computing Environments | Jeremy Straub
+Spatial Programming for Musical Transformations and Harmonization | Louis Bigo {Louis Bigo Dblpfexjibf}; Jean-Louis Giavitto {Jean-Louis Giavitto Dblpddxfige}; Antoine Spicher {Antoine Spicher Dblpbexdaha}
+Application of Force-Directed Graphs on Character Positioning | Christine Talbot; G. Michael Youngblood
+@session Models II | 
+Population Protocols on Graphs: A Hierarchy | Olivier Bournez; Jonas Lefèvre
+Spatial Computation and Algorithmic Information Content in Non-DNA based Molecular Self-Assembly | Germán Terrazas; Leong Ting Lui; Natalio Krasnogor
+@session Coordination | 
+Teams to Exploit Spatial Locality Among Agents | James Parker; Maria Gini
+Composing Gradients for a Context-Aware Navigation of Users in a Smart-City | Sara Montagna {Sara Montagna Dblpcaxbacf}; Mirko Viroli {Mirko Viroli Dblpvxmirkoviroli}

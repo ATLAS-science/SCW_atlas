@@ -1,0 +1,13 @@
+# SCW 2014 (7th SCW), held with AAMAS 2014
+# source: https://spatial-computing.lacl.fr/scw14 (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-22.
+# GAP: no sessions or session chairs yet.
+Self-Timed Patterning | Micah Brodsky
+Towards a Unified Model of Spatial Computing | Jacob Beal {Jacob Beal Dblpecxbjfd}; Mirko Viroli {Mirko Viroli Dblpvxmirkoviroli}; Ferruccio Damiani {Ferruccio Damiani Dblpbjxehec}
+Graph Stores based on Spatial Computers | Dominic Pacher; Robert Binna; Günther Specht {Günther Specht Dblpsxguntherspecht}
+@invited Causal Dynamics of Graphs and Discrete Manifolds | Pablo Arrighi
+Predicting Spatial Self-Organization with Statistical Moments | Linge Bai {Linge Bai Dblphcxfife}; Robert Gilmore; David Breen {David Breen Dblpdjxbhia}
+DiSCUS: a Simulation Platform for Conjugation Computing | Angel Goni-Moreno; Martyn Amos
+Population Dynamics and Spread of Invasive Species in Response to Changing Scale of Landscape Pattern Scenarios: Current Issues and Challenges | Audrey Lustig; Daniel Stouffer; Mariona Roige; Susan P. Worner
+Applying Spatial Computing to Everyday Interactive Designs | Stefan Dulman {Stefan Dulman Dblpgexihf}; Chris Kievid
+Memory as an Organizer of Dynamic Modules in a Network of Potential Interactions | Mesut Yucel; Uri Hershberg

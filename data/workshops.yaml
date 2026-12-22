@@ -1,0 +1,21 @@
+# All SCW workshops. Each was held together with a bigger conference (host): saso = SASO (IEEE International Conference on Self-Adaptive and Self-Organizing Systems), aamas = AAMAS (International Conference on Autonomous Agents and Multiagent Systems).
+# In the joint atlas of all conferences the galaxy of this workshop lies partly inside each host galaxy,
+# as much as its share of the editions held there.
+#
+# n        entry number here (1, 2, 3...); the workshop's own number is in the comment
+# year     year it took place
+# dates    dates of the workshop
+# place    city and country: the place of the host conference that year
+# web      the record of the proceedings (dblp page or DOI) or the programme page
+# program  the file in data/programs/ with its papers ("" = not found yet)
+# checked  true when the dates were read and the papers are in
+# host     the conference it was held together with that year (none = held on its own)
+# Made by tools/import_items.py from data/sources/editions.tsv.
+
+- {n: 1, year: 2008, dates: "October 20-24, 2008", place: "Venice, Italy", web: "https://projects.csail.mit.edu/scw08/program.html", program: "scw2008.txt", checked: true, host: saso}   # 1st SCW
+- {n: 2, year: 2009, dates: "September 14, 2009", place: "San Francisco, CA, USA", web: "https://doi.org/10.1109/SASOW.2010", program: "scw2009.txt", checked: true, host: saso}   # 2nd SCW
+- {n: 3, year: 2010, dates: "September 27 - October 1, 2010", place: "Budapest, Hungary", web: "https://doi.org/10.1109/SASOW.2010", program: "scw2010.txt", checked: true, host: saso}   # 3rd SCW
+- {n: 4, year: 2011, dates: "October 3-7, 2011", place: "Ann Arbor, MI, USA", web: "https://doi.org/10.1109/SASOW.2011", program: "scw2011.txt", checked: true, host: saso}   # 4th SCW
+- {n: 5, year: 2012, dates: "June 5, 2012", place: "Valencia, Spain", web: "https://spatial-computing.lacl.fr/scw12/start", program: "scw2012.txt", checked: true, host: aamas}   # 5th SCW
+- {n: 6, year: 2013, dates: "May 6, 2013", place: "Saint Paul, MN, USA", web: "https://spatial-computing.lacl.fr/scw13", program: "scw2013.txt", checked: true, host: aamas}   # 6th SCW
+- {n: 7, year: 2014, dates: "May 6, 2014", place: "Paris, France", web: "https://spatial-computing.lacl.fr/scw14", program: "scw2014.txt", checked: true, host: aamas}   # 7th SCW

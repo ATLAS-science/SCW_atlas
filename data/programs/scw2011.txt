@@ -1,0 +1,12 @@
+# SCW 2011 (4th SCW), held with SASO 2011
+# source: dblp (conf/saso) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-22.
+# GAP: no sessions or session chairs yet.
+On the Evaluation of Space-Time Functions | Jacob Beal {Jacob Beal Dblpecxbjfd}; Kyle Usbeck {Kyle Usbeck Dblpbaxfacb}
+Rekindling Parallelism | Frédéric Gruau {Frédéric Gruau Dblpgbxefc}; Fabien Michel {Fabien Michel Dblpicxji}
+Spatial Computers for Emergency Management | Avgoustinos Filippoupolitis {Avgoustinos Filippoupolitis Dblpchxidfj}; Gökçe Görbil {Gökçe Görbil Dblpaexidef}; Erol Gelenbe {Erol Gelenbe Dblpgxerolgelenbe}
+Convex Hulls on Cellular Spaces: Spatial Computing on Cellular Automata | Luidnel Maignan {Luidnel Maignan Dblpiixhaje}; Frédéric Gruau {Frédéric Gruau Dblpgbxefc}
+Spatial Sorting Algorithms for Parallel Computing in Networks | Max OrHai {Max OrHai Dblpbcexiecb}; Christof Teuscher {Christof Teuscher Dblptxchristofteuscher}
+State Space Exploration of Spatially Organized Populations of Agents | Antoine Dautriche {Antoine Dautriche Dblpbcexideb}; Jean-Louis Giavitto {Jean-Louis Giavitto Dblpddxfige}; Hanna Klaudel {Hanna Klaudel Dblpabxgffe}; Franck Pommereau {Franck Pommereau Dblphexgifb}
+Using Morphogenetic Models to Develop Spatial Structures | Jacob Beal {Jacob Beal Dblpecxbjfd}; Jessica Lowell {Jessica Lowell Dblpaexhgjd}; Annan Mozeika {Annan Mozeika Dblpaixhhei}; Kyle Usbeck {Kyle Usbeck Dblpbaxfacb}
+Homeostatic Architectures for Robust Spatial Computing | David H. Ackley {David H. Ackley Dblpbbxeadi}; Lance R. Williams {Lance R. Williams Dblpeexbgcf}
